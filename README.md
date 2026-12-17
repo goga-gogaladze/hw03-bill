@@ -1,5 +1,5 @@
 PS C:\Users\Goga Gogaladze\Desktop\10x\Lecture3> node bill.js
-///text
+```text
 Welcome to the bill splitter app! Lets split the 87$ bill between 4 friends.
 The number of friends is even.
 The bill is 87.
@@ -17,4 +17,4 @@ The wallet has 10.
 Can friend pay? No, they cannot pay.
 is the amount enough? No, the amount is not enough
 NaN
-/// 
+```
